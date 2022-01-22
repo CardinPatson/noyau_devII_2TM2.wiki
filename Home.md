@@ -96,3 +96,25 @@ De manière globale, 100% des fichiers ont été testés et 85 % des lignes sont
 Le résultat est concluant. Les 15% restants viennent du module bot car tous les conditions n'ont pas été testées, cela fera partie des améliorations futures.
 
 
+# Documentation utilisateur
+
+## Fonctionnalités
+
+1. **/help** : liste de toutes les commandes et leur utilité
+2. **/weather** : température, probabilité de pluie et prévisions (par défaut : LLN)
+   * un premier paramètre ***ville*** : choix de la localité
+3. **/news** : actualités nationales (par défaut)
+   * un paramètre ***pays*** : actualités du pays défini
+4. **/itinerary** : lien openstreetmap du trajet souhaité
+   * si un seul paramètre ***adresse*** : itinéraire à partir de LLN
+   * si deux paramètres ***adresse*** : itinéraire depuis la première adresse entrée
+5. **/resto** : liste de restaurants (par défaut : LLN)
+   * si un paramètre ***ville*** : restaurants répertoriés dans la ville définie
+6. **/cine** : liste des cinémas (par défaut : LLN)
+   * si un paramètre ***ville*** : cinémas répertoriés dans la ville définie
+7. **/opinion** : mesure de la satisfaction de l'utilisateur
+   * paramètre ***positif*** ou ***négatif*** 
+   * un deuxième paramètre ***commentaire*** : avis sous forme de chaine de caractères
+
+
+# Documentation installation du module
