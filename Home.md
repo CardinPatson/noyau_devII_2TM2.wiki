@@ -96,6 +96,44 @@ De manière globale, 100% des fichiers ont été testés et 85 % des lignes sont
 Le résultat est concluant. Les 15% restants viennent du module bot car tous les conditions n'ont pas été testées, cela fera partie des améliorations futures.
 
 
+# Documentation installation du module
+
+Veillez à vous trouver dans un environnement virtuel avant de d'introduire la commande ci-dessous : 
+
+```
+pip install Bot-Externe 0.0.9
+```
+
+## En clonant le répo
+
+---
+Dans le cas où vous clonez le répo veuillez à suivre les étapes suivantes suivant votre système d'exploitation 
+
+### Configuration de la directory root
+
+***
+Dans le dossier **src/data/config.py**, renommez la variable **ROOT_DIRECTORY** comme suit :
+```
+ROOT_DIRECTORY=nom_du_dossier_contenant_le_projet
+```
+### Linux
+
+---
+```
+python3 -m venv env
+./env/bin/activate
+pip install -r requirements.txt
+python main.py
+```
+### Windows
+
+---
+```
+python3 -m venv env  
+env\Scripts\Activate.ps1
+pip install -r requirements.txt 
+python main.py
+```
 # Documentation utilisateur
 
 ## Fonctionnalités
@@ -118,7 +156,11 @@ Dans n'importe quel chat de l'application, l'utilisateur peut entrer une des com
    * paramètre ***positif*** ou ***négatif*** 
    * un deuxième paramètre ***commentaire*** : avis sous forme de chaine de caractères
 
+Pour tester le bot veuillez tout d'abord à l'importer dans un fichier python; La liste des commandes disponibles se trouve dans la section Fonctionnalité
 
-# Documentation installation du module
+```
+from Bot.bot import Bot
 
-pip install Bot-Externe 0.0.9
+   if __name__ == "__main__":
+      print(Bot("/help"))
+```
