@@ -100,6 +100,8 @@ Le résultat est concluant. Les 15% restants viennent du module bot car tous les
 
 ## Fonctionnalités
 
+Dans n'importe quel chat de l'application, l'utilisateur peut entrer une des commandes suivantes : 
+
 1. **/help** : liste de toutes les commandes et leur utilité
 2. **/weather** : température, probabilité de pluie et prévisions (par défaut : LLN)
    * un premier paramètre ***ville*** : choix de la localité
@@ -119,4 +121,4 @@ Le résultat est concluant. Les 15% restants viennent du module bot car tous les
 
 # Documentation installation du module
 
-
+pip install Bot-Externe 0.0.9
