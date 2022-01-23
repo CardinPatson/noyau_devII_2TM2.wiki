@@ -166,3 +166,31 @@ from Bot.bot import Bot
    if __name__ == "__main__":
       print(Bot("/help"))
 ```
+
+# Integration du module à l'application commune 
+
+Lors de l'envoi d'un message, dans la vue qui se trouve dans le dossier **src/views/conservation.py**, send_message() teste si le message envoyé par l'utilisateur commence par un /. 
+Si c'est le cas, il procède dans un premier temps à une vérification du message pour savoir si, effectivement la commande est dans la liste prédéfinie. La commande est alors traitée si les paramètres répondent aux critères exigés.
+La réponse sera affichée sur l'interface graphique sous forme de message contenant le résultat du traitement de la commande avec l'heure d'envoi et signé E-Bot.
+
+Exemple ci-dessous : 
+
+```
+def send_message(self):
+        txt = self.inputs_container.ids.message_input.text
+
+        if txt:
+            msg = Message(datetime.now(), txt, "Moi")
+            self.messages_container.add_message(msg)
+            msg.send_to_db()
+
+            if txt[0] == "/":
+                message = Request(txt)
+
+                response_from_bot = str(Bot(message, COMMAND_LIST))
+
+                msg_res = Message(datetime.now(), response_from_bot, "E-Bot")
+                self.messages_container.add_message(msg_res, pos="left")
+
+```
+
