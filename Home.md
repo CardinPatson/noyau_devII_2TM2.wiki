@@ -98,16 +98,18 @@ Le résultat est concluant. Les 15% restants viennent du module bot car tous les
 
 # Documentation installation du module
 
+## En installant depuis pypi
+
 Veillez à vous trouver dans un environnement virtuel avant de d'introduire la commande ci-dessous : 
 
 ```
 pip install Bot-Externe 0.0.9
 ```
 
-## En clonant le répo
+## En clonant le repository
 
 ---
-Dans le cas où vous clonez le répo, veuillez suivre les étapes suivantes en fonction de votre système d'exploitation 
+Dans le cas où vous clonez le repository, veuillez suivre les étapes suivantes en fonction de votre système d'exploitation 
 
 ### Configuration de la directory root
 
