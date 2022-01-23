@@ -103,7 +103,7 @@ Le résultat est concluant. Les 15% restants viennent du module bot car tous les
 Veillez à vous trouver dans un environnement virtuel avant de d'introduire la commande ci-dessous : 
 
 ```
-pip install Bot-Externe 0.0.9
+pip install Bot-Externe
 ```
 
 ## En clonant le repository
