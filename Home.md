@@ -196,3 +196,8 @@ def send_message(self):
 
 ```
 
+# Automatisation du cycle de developpement
+
+Lors d'un release, le module est automatiquement testé sur github via le fichier python-publish.yml qui s'occupe de créeer un environnement où sont installés toutes les dépendances nécessaires au déployement. Puis le workflow s'occupe de Builder le module et établi la connexion avec le site pypi via le token API_BOT_TOKEN et déploie automatiquement le module.
+
+Attention lors d'un mise à jour du bot, la version doit être mise à jour aussi dans le fichier **setup.cfg** et seulement après vient la création du nouveau release
