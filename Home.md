@@ -170,7 +170,9 @@ from Bot.bot import Bot
 # Integration du module à l'application commune 
 
 Lors de l'envoi d'un message, dans la vue qui se trouve dans le dossier **src/views/conservation.py**, send_message() teste si le message envoyé par l'utilisateur commence par un /. 
-Si c'est le cas, il procède dans un premier temps à une vérification du message pour savoir si, effectivement la commande est dans la liste prédéfinie. La commande est alors traitée si les paramètres répondent aux critères exigés.
+
+Si c'est le cas, il procède dans un premier temps à une vérification du message pour savoir si, effectivement la commande est dans la liste prédéfinie. La commande est alors traitée si et seulement si les paramètres répondent aux critères exigés. Dans le cas contraire, il renvoie le message d'erreur adéquat.
+
 La réponse sera affichée sur l'interface graphique sous forme de message contenant le résultat du traitement de la commande avec l'heure d'envoi et signé E-Bot.
 
 Exemple ci-dessous : 
